@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="#transparency">Transparency</a> ·
   <a href="#app-preview">App preview</a> ·
   <a href="#ribble-in-numbers">Usage</a> ·
   <a href="#a-day-with-ribble">Student experience</a> ·
@@ -36,6 +37,15 @@ These Android screenshots use sample classes and test notifications to show how 
 | Notices and exams | College ID | Android alerts |
 | :---: | :---: | :---: |
 | [![Holiday and timetable notices](assets/preview/notices.webp)](assets/preview/notices.webp) | [![Add a college ID card](assets/preview/id-card.webp)](assets/preview/id-card.webp) | [![Sample reminders and live lecture progress](assets/preview/notifications.webp)](assets/preview/notifications.webp) |
+
+## Transparency
+
+You can [inspect selected Ribble modules and run 14 offline tests](open-source/). The examples show how Ribble selects a lab, calculates reminders and checks a Premium payment. The [MIT licence](open-source/LICENSE) applies only to that folder.
+
+- [How Premium payments are checked and what the public code can verify](TRANSPARENCY.md)
+- [Student data, usage tracking and deletion requests](PRIVACY.md)
+- [Android permissions and open questions](PERMISSIONS.md)
+- [Report a security concern privately](SECURITY.md)
 
 ## Ribble in numbers
 
@@ -101,4 +111,4 @@ The admin panel also helps the team review student accounts, notification delive
 
 ---
 
-This repository shares Ribble’s features and development progress. The Android app, admin panel and backend source code remain private.
+The full Android app, admin panel and backend remain private. Only the modules in [open-source/](open-source/) are published for reuse.
