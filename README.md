@@ -4,6 +4,13 @@
 
 <h1 align="center">Ribble</h1>
 
+> [!IMPORTANT]
+> **This public repository documents Ribble’s features, updates and development progress.** You can explore screenshots, release notes and [selected open-source modules](open-source/).
+>
+> **The main app, backend, admin panel and deployment repositories are private.**
+>
+> We may open-source the full project in the future. We haven’t decided whether to do so, and there’s no release timeline.
+
 <p align="center">
   <strong>What’s on now? Where’s my next class? When is my submission due?</strong><br>
   Ribble brings your timetable, exams and campus notices together on Android Phone.
