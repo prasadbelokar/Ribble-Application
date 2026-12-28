@@ -117,5 +117,5 @@ The full Android app, admin panel and backend remain private. Only the modules i
 
 - **[Sanket Padhyal](https://github.com/sanketpadhyal) — Lead Developer**<br>
   Oversees the entire Ribble project, from app and backend development to releases and ongoing maintenance.
-- **Prasad Belokar — Administration & Marketing**<br>
+- **[Prasad Belokar](https://github.com/prasadbelokar) — Administration & Marketing**<br>
   Manages the admin panel, keeps college timetables up to date and handles marketing for Ribble.
