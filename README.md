@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>What’s on now? Where’s my next class? When is my submission due?</strong><br>
-  Ribble brings your timetable, exams and campus notices together on Android.
+  Ribble brings your timetable, exams and campus notices together on Android Phone.
 </p>
 
 <p align="center">
