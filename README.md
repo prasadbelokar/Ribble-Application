@@ -112,3 +112,10 @@ The admin panel also helps the team review student accounts, notification delive
 ---
 
 The full Android app, admin panel and backend remain private. Only the modules in [open-source/](open-source/) are published for reuse.
+
+## Team
+
+- **[Sanket Padhyal](https://github.com/sanketpadhyal) — Lead Developer**<br>
+  Oversees the entire Ribble project, from app and backend development to releases and ongoing maintenance.
+- **Prasad Belokar — Administration & Marketing**<br>
+  Manages the admin panel, keeps college timetables up to date and handles marketing for Ribble.
