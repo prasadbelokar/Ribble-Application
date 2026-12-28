@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ribble.webp" width="104" alt="Ribble app logo">
+  <img src="assets/ribble-rounded.svg" width="104" alt="Ribble app logo">
 </p>
 
 <h1 align="center">Ribble</h1>
