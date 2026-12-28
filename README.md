@@ -13,6 +13,7 @@
   <a href="#app-preview">App preview</a> ·
   <a href="#ribble-in-numbers">Usage</a> ·
   <a href="#a-day-with-ribble">Student experience</a> ·
+  <a href="#device-security">Device security</a> ·
   <a href="#behind-the-timetable">Administration</a> ·
   <a href="#project-progress">Project progress</a>
 </p>
@@ -76,6 +77,13 @@ Sign in with Google, enter your name as it appears on your college record and co
 | At the campus entrance | Open a copy of your college ID card saved on your phone. |
 
 **Premium live alerts** let you follow a lecture from the Android notification panel. You can turn reminders on or off and check your payment history in the app.
+
+## Device security
+
+**Each Ribble account can be active on one device at a time.** If you sign in on a second phone while the first is still signed in, Ribble shows [Account active elsewhere](assets/preview/device-session.jpg).
+
+- **Switch phones** — Choose **Sign out other device and continue**. You can do this even if you no longer have the old phone. The old session ends, and the previous phone must sign in again to access account data.
+- **Keep the first phone signed in** — Choose **Use a different account** on the second phone.
 
 ## Behind the timetable
 
