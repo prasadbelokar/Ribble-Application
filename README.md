@@ -24,9 +24,13 @@
 
 These Android screenshots use sample classes and test notifications to show how Ribble works. For current schedules and notices, check the app.
 
-| Dashboard | Calendar | Daily timetable | Lecture feedback |
-| :---: | :---: | :---: | :---: |
-| [![Current practical with time remaining](assets/preview/dashboard.jpg)](assets/preview/dashboard.jpg) | [![December calendar with the selected day’s classes](assets/preview/calendar.jpg)](assets/preview/calendar.jpg) | [![Lectures and breaks in time order](assets/preview/timetable.jpg)](assets/preview/timetable.jpg) | [![Confirm whether a scheduled class took place](assets/preview/feedback.jpg)](assets/preview/feedback.jpg) |
+| Sign in | Device access | Dashboard |
+| :---: | :---: | :---: |
+| [![Ribble sign-in screen with college enrolment confirmation](assets/preview/sign-in.jpg)](assets/preview/sign-in.jpg) | [![Options when an account is active on another device](assets/preview/device-session.jpg)](assets/preview/device-session.jpg) | [![Current practical with time remaining](assets/preview/dashboard.jpg)](assets/preview/dashboard.jpg) |
+
+| Calendar | Daily timetable | Lecture feedback |
+| :---: | :---: | :---: |
+| [![December calendar with the selected day’s classes](assets/preview/calendar.jpg)](assets/preview/calendar.jpg) | [![Lectures and breaks in time order](assets/preview/timetable.jpg)](assets/preview/timetable.jpg) | [![Confirm whether a scheduled class took place](assets/preview/feedback.jpg)](assets/preview/feedback.jpg) |
 
 | Notices and exams | College ID | Android alerts |
 | :---: | :---: | :---: |
