@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/ribble.png" width="104" alt="Ribble app logo">
+</p>
+
 <h1 align="center">Ribble</h1>
 
 <p align="center">
@@ -19,11 +23,21 @@
 
 **28 December 2026** · Snapshot from the Ribble admin panel’s Overview and App Time reports.
 
+![Dashboard overview showing 25 verified students, 2 active accounts this week and 16 Premium members](assets/overview.png)
+
 | Total accounts | Verified students | Active Premium plans | Active in the last 7 days |
 | :---: | :---: | :---: | :---: |
 | **38** | **25** | **16** | **2** |
 
 **16 of 38 accounts (42.1%)** had an active Premium plan. The dashboard counts Premium status and student verification separately, so these groups can overlap.
+
+### Daily activity
+
+![Ribble activity chart for 29 November to 28 December 2026](assets/activity.png)
+
+### Time in the app
+
+![App Time dashboard showing 12 hours 33 minutes across 38 accounts](assets/app-time.png)
 
 | App usage | Recorded time |
 | :--- | ---: |
