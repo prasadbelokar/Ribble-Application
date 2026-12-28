@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="#ribble-in-numbers">Usage</a> ·
   <a href="#a-day-with-ribble">Student experience</a> ·
   <a href="#behind-the-timetable">Administration</a> ·
   <a href="#project-progress">Project progress</a>
@@ -13,6 +14,23 @@
 
 > [!IMPORTANT]
 > Ribble was built exclusively for **G. H. Raisoni Management College** and works only there. Its schedules and notices are specific to the college and its student groups.
+
+## Ribble in numbers
+
+**28 December 2026** · Snapshot from the Ribble admin panel’s Overview and App Time reports.
+
+| Total accounts | Verified students | Active Premium plans | Active in the last 7 days |
+| :---: | :---: | :---: | :---: |
+| **38** | **25** | **16** | **2** |
+
+**16 of 38 accounts (42.1%)** had an active Premium plan. The dashboard counts Premium status and student verification separately, so these groups can overlap.
+
+| App usage | Recorded time |
+| :--- | ---: |
+| Total time across all accounts | **12 h 33 min** |
+| Average time per account | **19 min 50 sec** |
+
+Usage time is cumulative across all 38 accounts. The seven-day window applies only to the active account count.
 
 ## A day with Ribble
 
