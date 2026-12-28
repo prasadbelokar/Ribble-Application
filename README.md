@@ -1,0 +1,47 @@
+<h1 align="center">Ribble</h1>
+
+<p align="center">
+  <strong>What’s on now? Where’s my next class? When is my submission due?</strong><br>
+  Ribble brings your timetable, exams and campus notices together on Android.
+</p>
+
+<p align="center">
+  <a href="#a-day-with-ribble">Student experience</a> ·
+  <a href="#behind-the-timetable">Administration</a> ·
+  <a href="#project-progress">Project progress</a>
+</p>
+
+> [!IMPORTANT]
+> Ribble was built exclusively for **G. H. Raisoni Management College** and works only there. Its schedules and notices are specific to the college and its student groups.
+
+## A day with Ribble
+
+Sign in with Google, enter your name as it appears on your college record and confirm your assigned group, called a **cluster**. Ribble then shows the timetable for that cluster.
+
+| When | What you can do |
+| :--- | :--- |
+| Before leaving for college | Check the first lecture, its start time, the room and the faculty member. |
+| Between classes | See how much time is left in a lecture or break and where to go next. |
+| When a class changes | Check notices and report whether a scheduled lecture took place. |
+| During exam week | Open the calendar to see colour-coded lectures, exams and submissions. Select a date for details. |
+| At the campus entrance | Open a copy of your college ID card saved on your phone. |
+
+**Premium live alerts** let you follow a lecture from the Android notification panel. You can turn reminders on or off and check your payment history in the app.
+
+## Behind the timetable
+
+Administrators can edit schedules by weekday and cluster. For example, if a Monday lab moves to another room for one group, the administrator can update that group’s timetable without changing the others.
+
+The admin panel also helps the team review student accounts, notification delivery, app usage and payments. The backend matches students to their schedules, handles exam and submission dates, and checks payment status before activating Premium.
+
+## Project progress
+
+| Milestone | What changed |
+| :--- | :--- |
+| **v2.0.0** | Introduced the redesigned dashboard, lecture reminders and UPI payments for Premium. |
+| **v3.0.0 · Current build** | Added enrolment-based cluster matching, a calendar for exams and submissions, lecture feedback and a saved ID card view. |
+| **December 2026** | Updated Premium payment checks and expanded automated tests for checkout and payment confirmations. |
+
+---
+
+This repository shares Ribble’s features and development progress. The Android app, admin panel and backend source code remain private.
