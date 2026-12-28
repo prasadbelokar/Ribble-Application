@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="#app-preview">App preview</a> ·
   <a href="#ribble-in-numbers">Usage</a> ·
   <a href="#a-day-with-ribble">Student experience</a> ·
   <a href="#behind-the-timetable">Administration</a> ·
@@ -18,6 +19,18 @@
 
 > [!IMPORTANT]
 > Ribble was built exclusively for **G. H. Raisoni Management College** and works only there. Its schedules and notices are specific to the college and its student groups.
+
+## App preview
+
+These Android screenshots use sample classes and test notifications to show how Ribble works. For current schedules and notices, check the app.
+
+| Dashboard | Calendar | Daily timetable | Lecture feedback |
+| :---: | :---: | :---: | :---: |
+| [![Current practical with time remaining](assets/preview/dashboard.jpg)](assets/preview/dashboard.jpg) | [![December calendar with the selected day’s classes](assets/preview/calendar.jpg)](assets/preview/calendar.jpg) | [![Lectures and breaks in time order](assets/preview/timetable.jpg)](assets/preview/timetable.jpg) | [![Confirm whether a scheduled class took place](assets/preview/feedback.jpg)](assets/preview/feedback.jpg) |
+
+| Notices and exams | College ID | Android alerts |
+| :---: | :---: | :---: |
+| [![Holiday and timetable notices](assets/preview/notices.jpg)](assets/preview/notices.jpg) | [![Add a college ID card](assets/preview/id-card.jpg)](assets/preview/id-card.jpg) | [![Sample reminders and live lecture progress](assets/preview/notifications.jpg)](assets/preview/notifications.jpg) |
 
 ## Ribble in numbers
 
