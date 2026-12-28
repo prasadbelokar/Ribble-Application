@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ribble.png" width="104" alt="Ribble app logo">
+  <img src="assets/ribble.webp" width="104" alt="Ribble app logo">
 </p>
 
 <h1 align="center">Ribble</h1>
@@ -27,21 +27,21 @@ These Android screenshots use sample classes and test notifications to show how 
 
 | Sign in | Device access | Dashboard |
 | :---: | :---: | :---: |
-| [![Ribble sign-in screen with college enrolment confirmation](assets/preview/sign-in.jpg)](assets/preview/sign-in.jpg) | [![Options when an account is active on another device](assets/preview/device-session.jpg)](assets/preview/device-session.jpg) | [![Current practical with time remaining](assets/preview/dashboard.jpg)](assets/preview/dashboard.jpg) |
+| [![Ribble sign-in screen with college enrolment confirmation](assets/preview/sign-in.webp)](assets/preview/sign-in.webp) | [![Options when an account is active on another device](assets/preview/device-session.webp)](assets/preview/device-session.webp) | [![Current practical with time remaining](assets/preview/dashboard.webp)](assets/preview/dashboard.webp) |
 
 | Calendar | Daily timetable | Lecture feedback |
 | :---: | :---: | :---: |
-| [![December calendar with the selected day’s classes](assets/preview/calendar.jpg)](assets/preview/calendar.jpg) | [![Lectures and breaks in time order](assets/preview/timetable.jpg)](assets/preview/timetable.jpg) | [![Confirm whether a scheduled class took place](assets/preview/feedback.jpg)](assets/preview/feedback.jpg) |
+| [![December calendar with the selected day’s classes](assets/preview/calendar.webp)](assets/preview/calendar.webp) | [![Lectures and breaks in time order](assets/preview/timetable.webp)](assets/preview/timetable.webp) | [![Confirm whether a scheduled class took place](assets/preview/feedback.webp)](assets/preview/feedback.webp) |
 
 | Notices and exams | College ID | Android alerts |
 | :---: | :---: | :---: |
-| [![Holiday and timetable notices](assets/preview/notices.jpg)](assets/preview/notices.jpg) | [![Add a college ID card](assets/preview/id-card.jpg)](assets/preview/id-card.jpg) | [![Sample reminders and live lecture progress](assets/preview/notifications.jpg)](assets/preview/notifications.jpg) |
+| [![Holiday and timetable notices](assets/preview/notices.webp)](assets/preview/notices.webp) | [![Add a college ID card](assets/preview/id-card.webp)](assets/preview/id-card.webp) | [![Sample reminders and live lecture progress](assets/preview/notifications.webp)](assets/preview/notifications.webp) |
 
 ## Ribble in numbers
 
 **28 December 2026** · Snapshot from the Ribble admin panel’s Overview and App Time reports.
 
-![Dashboard overview showing 25 verified students, 2 active accounts this week and 16 Premium members](assets/overview.png)
+![Dashboard overview showing 25 verified students, 2 active accounts this week and 16 Premium members](assets/overview.webp)
 
 | Total accounts | Verified students | Active Premium plans | Active in the last 7 days |
 | :---: | :---: | :---: | :---: |
@@ -51,11 +51,11 @@ These Android screenshots use sample classes and test notifications to show how 
 
 ### Daily activity
 
-![Ribble activity chart for 29 November to 28 December 2026](assets/activity.png)
+![Ribble activity chart for 29 November to 28 December 2026](assets/activity.webp)
 
 ### Time in the app
 
-![App Time dashboard showing 12 hours 33 minutes across 38 accounts](assets/app-time.png)
+![App Time dashboard showing 12 hours 33 minutes across 38 accounts](assets/app-time.webp)
 
 | App usage | Recorded time |
 | :--- | ---: |
@@ -80,7 +80,7 @@ Sign in with Google, enter your name as it appears on your college record and co
 
 ## Device security
 
-**Each Ribble account can be active on one device at a time.** If you sign in on a second phone while the first is still signed in, Ribble shows [Account active elsewhere](assets/preview/device-session.jpg).
+**Each Ribble account can be active on one device at a time.** If you sign in on a second phone while the first is still signed in, Ribble shows [Account active elsewhere](assets/preview/device-session.webp).
 
 - **Switch phones** — Choose **Sign out other device and continue**. You can do this even if you no longer have the old phone. The old session ends, and the previous phone must sign in again to access account data.
 - **Keep the first phone signed in** — Choose **Use a different account** on the second phone.
